@@ -26,7 +26,7 @@ g++ -std=c++17 file.cpp
   - `cin_ignore_demo.cpp`
   - `data_types_demo.cpp`
   - `operators_demo.cpp`
-  - - `01-control-flow/` — Selected Conditional Statements & Loops problems worth revisiting
+- - `01-control-flow/` — Selected Conditional Statements & Loops problems worth revisiting
   - `calculator.cpp` — `switch`/`default` branching and exact error output
   - `fizzbuzz.cpp` — `if / else if` condition ordering
   - `break_and_continue.cpp` — `break` vs. `continue` priority ordering
