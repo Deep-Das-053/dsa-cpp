@@ -14,7 +14,7 @@ g++ -std=c++17 file.cpp
 ```
 
 ## Progress
-- **GeeksforGeeks C++ Track:** 36 / 112 solved
+- **GeeksforGeeks C++ Track:** 43 / 112 solved
   - Input Output: 10 / 10
   - Data Types: 5 / 5
   - Operators: 12 / 12
@@ -26,7 +26,7 @@ g++ -std=c++17 file.cpp
   - `cin_ignore_demo.cpp`
   - `data_types_demo.cpp`
   - `operators_demo.cpp`
-  - - `01-control-flow/` — Selected Conditional Statements & Loops problems worth revisiting
+- `01-control-flow/` — Selected Conditional Statements & Loops problems worth revisiting
   - `calculator.cpp` — `switch`/`default` branching and exact error output
   - `fizzbuzz.cpp` — `if / else if` condition ordering
   - `break_and_continue.cpp` — `break` vs. `continue` priority ordering
